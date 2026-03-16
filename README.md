@@ -16,7 +16,7 @@ Students can use this project to learn Python, Streamlit, and GitHub workflow wh
 - Ideal for learning Python, Streamlit, and Git  
 
 ## Technologies Used
-- **Python 3.10+**  
+- **Python **  
 - **Streamlit** – interactive web app framework  
 - **Random module** – to generate random stories  
 - **Git & GitHub** – version control and project deployment  
