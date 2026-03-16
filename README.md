@@ -1,15 +1,10 @@
-# 🕷️ Tiny Horror Story Generator
+  # 👻 Tiny Horror Story Generator
 
-A fun beginner AI app that generates tiny 2–3 sentence horror stories.
+A simple Streamlit app that generates short, scary 2–3 sentence horror stories based on your input—**no API key required**.
 
-## How It Works
-- Enter a setting, object, or character  
-- AI creates a short horror story using Google Gemini AI
+## Features
 
-## Tech
-- Python
-- Streamlit
-- Google Gemini API
-
-## Run Locally
-1. Install dependencies:
+- Enter a setting, object, or character and get a tiny horror story.  
+- Fully offline; does not require Google GenAI or any API.  
+- Randomized story templates for variety.  
+- Lightweight and easy to run
